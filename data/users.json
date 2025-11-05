@@ -1,0 +1,12 @@
+{
+  "users": [
+    {
+      "username": "Miguel",
+      "password_hash": "2a057642222a878bc360f52f8e1f0dfd2af93196f123269397423155a4ec4884"
+    },
+    {
+      "username": "Novo1",
+      "password_hash": "2a057642222a878bc360f52f8e1f0dfd2af93196f123269397423155a4ec4884"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "transacoes": [
+    {
+      "id": 1,
+      "descricao": "Paguei 500 reais de aluguel",
+      "categoria": "Moradia",
+      "valor": 500.0,
+      "data": "2025-11-05"
+    },
+    {
+      "id": 2,
+      "descricao": "Paguei 200 reais com alimentação",
+      "categoria": "Outros",
+      "valor": 200.0,
+      "data": "2025-11-05"
+    },
+    {
+      "id": 3,
+      "descricao": "500 reais de comida",
+      "categoria": "Alimentação",
+      "valor": 500.0,
+      "data": "2025-11-05"
+    },
+    {
+      "id": 4,
+      "descricao": "Eu investi 500 reais",
+      "categoria": "Outros",
+      "valor": 500.0,
+      "data": "2025-11-05"
+    },
+    {
+      "id": 5,
+      "descricao": "Eu investi 50 reais",
+      "categoria": "Investimentos",
+      "valor": 50.0,
+      "data": "2025-11-05"
+    },
+    {
+      "id": 6,
+      "descricao": "Gastei 200 reais com alimentação",
+      "categoria": "Alimentação",
+      "valor": 200.0,
+      "data": "2025-11-05"
+    },
+    {
+      "id": 7,
+      "descricao": "Gastei 50 reais saindo com meus",
+      "categoria": "Outros",
+      "valor": 50.0,
+      "data": "2025-11-05"
+    },
+    {
+      "id": 8,
+      "descricao": "50 reais com lazer",
+      "categoria": "Lazer",
+      "valor": 50.0,
+      "data": "2025-11-05"
+    }
+  ]
+}
